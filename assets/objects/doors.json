@@ -1,0 +1,112 @@
+{
+	"_schema_notes": {
+		"how_to_add": "Door styles used by the Level Editor for room connectors and decorative closed doors."
+	},
+	"items": [
+		{
+			"enabled": true,
+			"frame_color": [
+				0.12,
+				0.14,
+				0.2
+			],
+			"glow_color": [
+				0.12,
+				0.9,
+				1.0
+			],
+			"height": 2.7,
+			"id": "club_neon_door",
+			"label": "CLUB NEON DOOR",
+			"model": "",
+			"normal_texture": "",
+			"panel_color": [
+				0.16,
+				0.18,
+				0.26
+			],
+			"texture": "",
+			"thickness": 0.18,
+			"width": 1.9
+		},
+		{
+			"enabled": true,
+			"frame_color": [
+				0.18,
+				0.2,
+				0.22
+			],
+			"glow_color": [
+				1.0,
+				0.35,
+				0.16
+			],
+			"height": 2.7,
+			"id": "steel_security_door",
+			"label": "STEEL SECURITY DOOR",
+			"model": "",
+			"normal_texture": "",
+			"panel_color": [
+				0.28,
+				0.3,
+				0.34
+			],
+			"texture": "",
+			"thickness": 0.22,
+			"width": 1.9
+		},
+		{
+			"enabled": true,
+			"frame_color": [
+				0.68,
+				0.52,
+				0.18
+			],
+			"glow_color": [
+				1.0,
+				0.78,
+				0.28
+			],
+			"height": 2.7,
+			"id": "vip_velvet_door",
+			"label": "VIP VELVET DOOR",
+			"model": "",
+			"normal_texture": "",
+			"panel_color": [
+				0.42,
+				0.08,
+				0.22
+			],
+			"texture": "",
+			"thickness": 0.18,
+			"width": 1.9
+		},
+		{
+			"enabled": true,
+			"frame_color": [
+				0.22,
+				0.26,
+				0.32
+			],
+			"glow_color": [
+				0.95,
+				0.22,
+				0.82
+			],
+			"height": 2.7,
+			"id": "glass_club_door",
+			"label": "FROSTED GLASS DOOR",
+			"model": "",
+			"normal_texture": "",
+			"panel_color": [
+				0.55,
+				0.88,
+				0.98,
+				0.42
+			],
+			"texture": "",
+			"thickness": 0.12,
+			"width": 1.9
+		}
+	]
+}

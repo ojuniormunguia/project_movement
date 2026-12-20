@@ -1,0 +1,43 @@
+[gd_scene load_steps=6 format=3]
+
+[ext_resource type="Script" path="res://scripts/enemy_ai.gd" id="1_enemy"]
+[ext_resource type="PackedScene" path="res://assets/characters/Quaternius_Mannequin.glb" id="2_model"]
+[ext_resource type="Script" path="res://scripts/soft_ragdoll_controller.gd" id="3_ragdoll"]
+[ext_resource type="Script" path="res://scripts/weapon_component.gd" id="4_weapon"]
+
+[sub_resource type="CapsuleShape3D" id="CapsuleShape3D_enemy"]
+radius = 0.34
+height = 1.78
+
+[node name="Enemy" type="CharacterBody3D" groups=["enemies"]]
+collision_layer = 4
+collision_mask = 1
+script = ExtResource("1_enemy")
+
+[node name="CollisionShape3D" type="CollisionShape3D" parent="."]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0.89, 0)
+shape = SubResource("CapsuleShape3D_enemy")
+
+[node name="VisualRoot" type="Node3D" parent="."]
+
+[node name="CharacterModel" parent="VisualRoot" instance=ExtResource("2_model")]
+
+[node name="NavigationAgent3D" type="NavigationAgent3D" parent="."]
+path_desired_distance = 0.6
+target_desired_distance = 1.8
+
+[node name="AnimationTree" type="AnimationTree" parent="."]
+active = false
+
+[node name="SoftRagdollController" type="Node" parent="."]
+script = ExtResource("3_ragdoll")
+
+[node name="WeaponComponent" type="Node" parent="."]
+script = ExtResource("4_weapon")
+
+[node name="StatusLabel" type="Label3D" parent="."]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 2.08, 0)
+billboard = 1
+text = "PATROL | HP 100"
+font_size = 32
+outline_size = 8

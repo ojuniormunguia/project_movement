@@ -1,0 +1,230 @@
+{
+	"_schema_notes": {
+		"how_to_add": "Add wall/floor materials with optional albedo_texture and normal_texture (.png/.jpg/.webp) in res://assets/materials/."
+	},
+	"items": [
+		{
+			"albedo_texture": "",
+			"enabled": true,
+			"id": "dev_floor",
+			"label": "DEV FLOOR GRID",
+			"metallic": 0.12,
+			"normal_scale": 1.0,
+			"normal_texture": "",
+			"roughness": 0.45,
+			"tint": [
+				0.180000007152557,
+				0.219999998807907,
+				0.280000001192093
+			],
+			"uv_scale": 0.5
+		},
+		{
+			"albedo_texture": "",
+			"emission": [
+				0.0,
+				0.0,
+				0.0
+			],
+			"emission_energy": 0.0,
+			"enabled": true,
+			"id": "dev_wall",
+			"label": "DEV WALL GRID",
+			"metallic": 0.08,
+			"normal_scale": 1.0,
+			"normal_texture": "",
+			"roughness": 0.55,
+			"tint": [
+				0.22,
+				0.2,
+				0.3
+			],
+			"use_dev_preset": "wall_press",
+			"uv_scale": 0.5
+		},
+		{
+			"albedo_texture": "",
+			"emission": [
+				0.0,
+				0.0,
+				0.0
+			],
+			"emission_energy": 0.0,
+			"enabled": true,
+			"id": "dev_cover",
+			"label": "DEV COVER ORANGE",
+			"metallic": 0.1,
+			"normal_scale": 1.0,
+			"normal_texture": "",
+			"roughness": 0.48,
+			"tint": [
+				0.78,
+				0.44,
+				0.16
+			],
+			"use_dev_preset": "vault_wall",
+			"uv_scale": 0.5
+		},
+		{
+			"albedo_texture": "",
+			"emission": [
+				0.0,
+				0.0,
+				0.0
+			],
+			"emission_energy": 0.0,
+			"enabled": true,
+			"id": "dev_platform",
+			"label": "DEV PLATFORM BLUE",
+			"metallic": 0.15,
+			"normal_scale": 1.0,
+			"normal_texture": "",
+			"roughness": 0.45,
+			"tint": [
+				0.18,
+				0.48,
+				0.72
+			],
+			"use_dev_preset": "climb_platform",
+			"uv_scale": 0.5
+		},
+		{
+			"albedo_texture": "",
+			"emission": [
+				0.0,
+				0.0,
+				0.0
+			],
+			"emission_energy": 0.0,
+			"enabled": true,
+			"id": "dev_stairs",
+			"label": "DEV STAIRS",
+			"metallic": 0.1,
+			"normal_scale": 1.0,
+			"normal_texture": "",
+			"roughness": 0.6,
+			"tint": [
+				0.34,
+				0.38,
+				0.42
+			],
+			"use_dev_preset": "stairs_ramp",
+			"uv_scale": 0.5
+		},
+		{
+			"albedo_texture": "",
+			"emission": [
+				0.14,
+				0.02,
+				0.1
+			],
+			"emission_energy": 0.35,
+			"enabled": true,
+			"id": "neon_velvet",
+			"label": "NEON VELVET",
+			"metallic": 0.05,
+			"normal_scale": 1.0,
+			"normal_texture": "",
+			"roughness": 0.76,
+			"tint": [
+				0.46,
+				0.09,
+				0.28
+			],
+			"use_dev_preset": "",
+			"uv_scale": 0.5
+		},
+		{
+			"albedo_texture": "",
+			"emission": [
+				0.0,
+				0.0,
+				0.0
+			],
+			"emission_energy": 0.0,
+			"enabled": true,
+			"id": "club_concrete",
+			"label": "CLUB CONCRETE",
+			"metallic": 0.04,
+			"normal_scale": 1.0,
+			"normal_texture": "",
+			"roughness": 0.82,
+			"tint": [
+				0.24,
+				0.25,
+				0.29
+			],
+			"use_dev_preset": "",
+			"uv_scale": 0.5
+		},
+		{
+			"albedo_texture": "",
+			"emission": [
+				0.0,
+				0.0,
+				0.0
+			],
+			"emission_energy": 0.0,
+			"enabled": true,
+			"id": "dark_steel",
+			"label": "DARK STEEL",
+			"metallic": 0.78,
+			"normal_scale": 1.0,
+			"normal_texture": "",
+			"roughness": 0.28,
+			"tint": [
+				0.14,
+				0.17,
+				0.22
+			],
+			"use_dev_preset": "",
+			"uv_scale": 0.5
+		},
+		{
+			"albedo_texture": "",
+			"emission": [
+				0.08,
+				0.65,
+				0.9
+			],
+			"emission_energy": 0.65,
+			"enabled": true,
+			"id": "neon_tile",
+			"label": "NEON DANCE TILE",
+			"metallic": 0.25,
+			"normal_scale": 1.0,
+			"normal_texture": "",
+			"roughness": 0.18,
+			"tint": [
+				0.1,
+				0.78,
+				0.96
+			],
+			"use_dev_preset": "",
+			"uv_scale": 0.5
+		},
+		{
+			"albedo_texture": "",
+			"emission": [
+				0.12,
+				0.08,
+				0.02
+			],
+			"emission_energy": 0.2,
+			"enabled": true,
+			"id": "gold_marble",
+			"label": "VIP GOLD MARBLE",
+			"metallic": 0.45,
+			"normal_scale": 1.0,
+			"normal_texture": "",
+			"roughness": 0.22,
+			"tint": [
+				0.86,
+				0.68,
+				0.32
+			],
+			"use_dev_preset": "",
+			"uv_scale": 0.5
+		}
+	]
+}

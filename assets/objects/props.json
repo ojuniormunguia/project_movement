@@ -1,0 +1,203 @@
+{
+	"_schema_notes": {
+		"how_to_add": "Decorative props and club dressing placed in Freeroam editor mode."
+	},
+	"items": [
+		{
+			"destructible": false,
+			"emission": [
+				0.12,
+				0.85,
+				1.0
+			],
+			"emission_energy": 0.55,
+			"enabled": true,
+			"id": "dj_turntable",
+			"label": "DJ TURNTABLE RIG",
+			"metallic": 0.55,
+			"model": "",
+			"normal_texture": "",
+			"physics_body": false,
+			"roughness": 0.28,
+			"size": [
+				1.8,
+				1.05,
+				0.85
+			],
+			"texture": "",
+			"tint": [
+				0.16,
+				0.18,
+				0.24
+			]
+		},
+		{
+			"destructible": true,
+			"emission": [
+				1.0,
+				0.18,
+				0.78
+			],
+			"emission_energy": 1.8,
+			"enabled": true,
+			"id": "neon_sign_bar",
+			"label": "NEON BAR SIGN",
+			"metallic": 0.15,
+			"model": "",
+			"normal_texture": "",
+			"physics_body": false,
+			"roughness": 0.2,
+			"size": [
+				1.6,
+				0.55,
+				0.12
+			],
+			"texture": "",
+			"tint": [
+				1.0,
+				0.18,
+				0.78
+			]
+		},
+		{
+			"destructible": false,
+			"emission": [
+				0.45,
+				0.65,
+				0.95
+			],
+			"emission_energy": 0.45,
+			"enabled": true,
+			"id": "disco_mirrorball",
+			"label": "DISCO MIRRORBALL",
+			"metallic": 0.95,
+			"model": "",
+			"normal_texture": "",
+			"physics_body": false,
+			"roughness": 0.08,
+			"size": [
+				0.85,
+				0.85,
+				0.85
+			],
+			"texture": "",
+			"tint": [
+				0.92,
+				0.95,
+				1.0
+			]
+		},
+		{
+			"destructible": false,
+			"emission": [
+				0.16,
+				0.42,
+				0.95
+			],
+			"emission_energy": 0.3,
+			"enabled": true,
+			"id": "speaker_stack",
+			"label": "SUBWOOFER STACK",
+			"metallic": 0.2,
+			"model": "",
+			"normal_texture": "",
+			"physics_body": false,
+			"roughness": 0.62,
+			"size": [
+				0.95,
+				1.85,
+				0.8
+			],
+			"texture": "",
+			"tint": [
+				0.12,
+				0.12,
+				0.15
+			]
+		},
+		{
+			"destructible": true,
+			"emission": [
+				0.0,
+				0.0,
+				0.0
+			],
+			"emission_energy": 0.0,
+			"enabled": true,
+			"id": "velvet_rope_post",
+			"label": "VELVET ROPE STANCHION",
+			"metallic": 0.82,
+			"model": "",
+			"normal_texture": "",
+			"physics_body": true,
+			"roughness": 0.22,
+			"size": [
+				0.35,
+				1.02,
+				0.35
+			],
+			"texture": "",
+			"tint": [
+				0.86,
+				0.68,
+				0.22
+			]
+		},
+		{
+			"destructible": false,
+			"emission": [
+				0.0,
+				0.0,
+				0.0
+			],
+			"emission_energy": 0.0,
+			"enabled": true,
+			"id": "champagne_ice_bucket",
+			"label": "CHAMPAGNE BUCKET",
+			"metallic": 0.88,
+			"model": "",
+			"normal_texture": "",
+			"physics_body": true,
+			"roughness": 0.15,
+			"size": [
+				0.36,
+				0.42,
+				0.36
+			],
+			"texture": "",
+			"tint": [
+				0.85,
+				0.88,
+				0.94
+			]
+		},
+		{
+			"destructible": true,
+			"emission": [
+				0.18,
+				0.95,
+				0.98
+			],
+			"emission_energy": 2.0,
+			"enabled": true,
+			"id": "neon_pillar_lamp",
+			"label": "NEON TUBE LAMP",
+			"metallic": 0.1,
+			"model": "",
+			"normal_texture": "",
+			"physics_body": false,
+			"roughness": 0.15,
+			"size": [
+				0.22,
+				2.2,
+				0.22
+			],
+			"texture": "",
+			"tint": [
+				0.18,
+				0.95,
+				0.98
+			]
+		}
+	]
+}

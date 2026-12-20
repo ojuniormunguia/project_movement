@@ -1,0 +1,309 @@
+{
+	"_schema_notes": {
+		"how_to_add": "Drop your .obj/.glb/.gltf/.tscn + .png into res://assets/objects/ and add an entry to 'items'. Set 'destructible': true/false, 'interactable': true for sittable seats/couches, and choose size via 'size' ([x,y,z]), 'height_m', or 'scale'.",
+		"types": {
+			"bar_counter": "Waist-high counter/desk cover; supports 'spawn_clutter_on_top': true.",
+			"cabinet": "Tall solid cover (arcade, pachinko, jukebox, vending machine, speaker tower).",
+			"couch": "Interactable lounge sofa/booth + waist-high cover. Optional destructible.",
+			"decor": "Dressing props (planters, floor lamps, trash cans, pedestals).",
+			"divider": "Tall partition/screen breaking sightlines; great for destructible glass/wood panels.",
+			"seat": "Interactable single seat ([E] to sit, [WASD/E/Space] to stand). Optional destructible.",
+			"table": "Low cover surface; supports 'spawn_clutter_on_top': true to scatter bottles/glasses on top."
+		}
+	},
+	"items": [
+		{
+			"break_material": "wood",
+			"destructible": true,
+			"emission": [
+				0.0,
+				0.0,
+				0.0
+			],
+			"emission_energy": 0.0,
+			"enabled": true,
+			"health": 35.0,
+			"id": "velvet_bar_stool",
+			"interactable": true,
+			"label": "VELVET BAR STOOL",
+			"metallic": 0.18,
+			"model": "",
+			"pixel_art": false,
+			"provides_cover": false,
+			"roughness": 0.58,
+			"seat_offset": [
+				0.0,
+				0.5,
+				0.0
+			],
+			"seat_yaw_deg": 0.0,
+			"size": [
+				0.48,
+				0.78,
+				0.48
+			],
+			"spawn_clutter_on_top": false,
+			"spawn_weight": 1.8,
+			"spawn_zones": [
+				"club_lounge",
+				"apartment"
+			],
+			"texture": "",
+			"tint": [
+				0.72,
+				0.16,
+				0.34
+			],
+			"type": "seat"
+		},
+		{
+			"destructible": false,
+			"enabled": true,
+			"health": 45.0,
+			"id": "vip_lounge_couch",
+			"interactable": true,
+			"label": "VIP LOUNGE COUCH",
+			"model": "couch_1.obj",
+			"normal_texture": "couch_1_tex_normal.png",
+			"pixel_filter": true,
+			"provides_cover": true,
+			"roughness_texture": "couch_1_tex_roughness.png",
+			"seat_offset": [
+				0.0,
+				0.48,
+				0.1
+			],
+			"size": [
+				2.1,
+				0.9,
+				0.9
+			],
+			"texture": "couch_1_tex.png",
+			"tint": [
+				0.419999986886978,
+				0.119999997317791,
+				0.360000014305115
+			],
+			"type": "couch"
+		},
+		{
+			"break_material": "glass",
+			"destructible": true,
+			"emission": [
+				0.1,
+				0.45,
+				0.65
+			],
+			"emission_energy": 0.18,
+			"enabled": true,
+			"health": 22.0,
+			"id": "cocktail_glass_table",
+			"interactable": false,
+			"label": "GLASS COCKTAIL TABLE",
+			"metallic": 0.25,
+			"model": "",
+			"pixel_art": false,
+			"provides_cover": true,
+			"roughness": 0.1,
+			"seat_offset": [
+				0.0,
+				0.0,
+				0.0
+			],
+			"seat_yaw_deg": 0.0,
+			"size": [
+				1.05,
+				0.72,
+				1.05
+			],
+			"spawn_clutter_on_top": true,
+			"spawn_weight": 1.5,
+			"spawn_zones": [
+				"club_lounge",
+				"club_floor"
+			],
+			"texture": "",
+			"tint": [
+				0.58,
+				0.88,
+				0.96
+			],
+			"type": "table"
+		},
+		{
+			"break_material": "metal",
+			"destructible": false,
+			"emission": [
+				0.12,
+				0.85,
+				0.95
+			],
+			"emission_energy": 0.55,
+			"enabled": true,
+			"health": 150.0,
+			"id": "neon_bar_counter",
+			"interactable": false,
+			"label": "NEON BAR COUNTER",
+			"metallic": 0.45,
+			"model": "",
+			"pixel_art": false,
+			"provides_cover": true,
+			"roughness": 0.35,
+			"seat_offset": [
+				0.0,
+				0.0,
+				0.0
+			],
+			"seat_yaw_deg": 0.0,
+			"size": [
+				2.4,
+				1.06,
+				0.85
+			],
+			"spawn_clutter_on_top": true,
+			"spawn_weight": 0.9,
+			"spawn_zones": [
+				"club_lounge"
+			],
+			"texture": "",
+			"tint": [
+				0.18,
+				0.16,
+				0.24
+			],
+			"type": "bar_counter"
+		},
+		{
+			"break_material": "glass",
+			"destructible": true,
+			"emission": [
+				0.0,
+				0.0,
+				0.0
+			],
+			"emission_energy": 0.0,
+			"enabled": true,
+			"health": 24.0,
+			"id": "club_glass_divider",
+			"interactable": false,
+			"label": "GLASS PRIVACY DIVIDER",
+			"metallic": 0.25,
+			"model": "",
+			"pixel_art": false,
+			"provides_cover": false,
+			"roughness": 0.08,
+			"seat_offset": [
+				0.0,
+				0.0,
+				0.0
+			],
+			"seat_yaw_deg": 0.0,
+			"size": [
+				2.2,
+				2.2,
+				0.18
+			],
+			"spawn_clutter_on_top": false,
+			"spawn_weight": 0.9,
+			"spawn_zones": [
+				"club_floor"
+			],
+			"texture": "",
+			"tint": [
+				0.54,
+				0.84,
+				0.96
+			],
+			"type": "divider"
+		},
+		{
+			"break_material": "metal",
+			"destructible": true,
+			"emission": [
+				0.95,
+				0.25,
+				0.65
+			],
+			"emission_energy": 0.65,
+			"enabled": true,
+			"health": 65.0,
+			"id": "retro_arcade_cabinet",
+			"interactable": false,
+			"label": "ARCADE CABINET",
+			"metallic": 0.5,
+			"model": "",
+			"pixel_art": false,
+			"provides_cover": true,
+			"roughness": 0.42,
+			"seat_offset": [
+				0.0,
+				0.0,
+				0.0
+			],
+			"seat_yaw_deg": 0.0,
+			"size": [
+				0.86,
+				1.86,
+				0.78
+			],
+			"spawn_clutter_on_top": false,
+			"spawn_weight": 1.0,
+			"spawn_zones": [
+				"club_floor",
+				"club_lounge"
+			],
+			"texture": "",
+			"tint": [
+				0.18,
+				0.2,
+				0.3
+			],
+			"type": "cabinet"
+		},
+		{
+			"break_material": "wood",
+			"destructible": true,
+			"emission": [
+				0.0,
+				0.0,
+				0.0
+			],
+			"emission_energy": 0.0,
+			"enabled": true,
+			"health": 30.0,
+			"id": "neon_floor_planter",
+			"interactable": false,
+			"label": "NEON FLOOR PLANTER",
+			"metallic": 0.05,
+			"model": "",
+			"pixel_art": false,
+			"provides_cover": false,
+			"roughness": 0.72,
+			"seat_offset": [
+				0.0,
+				0.0,
+				0.0
+			],
+			"seat_yaw_deg": 0.0,
+			"size": [
+				0.64,
+				1.12,
+				0.64
+			],
+			"spawn_clutter_on_top": false,
+			"spawn_weight": 1.0,
+			"spawn_zones": [
+				"club_floor",
+				"club_lounge",
+				"apartment"
+			],
+			"texture": "",
+			"tint": [
+				0.22,
+				0.62,
+				0.32
+			],
+			"type": "decor"
+		}
+	]
+}

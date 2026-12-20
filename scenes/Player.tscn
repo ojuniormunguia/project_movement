@@ -1,0 +1,88 @@
+[gd_scene load_steps=9 format=3]
+
+[ext_resource type="Script" path="res://scripts/player_controller.gd" id="1_player"]
+[ext_resource type="PackedScene" path="res://assets/characters/Quaternius_Mannequin.glb" id="2_model"]
+[ext_resource type="Script" path="res://scripts/parkour_component.gd" id="3_parkour"]
+[ext_resource type="Script" path="res://scripts/soft_ragdoll_controller.gd" id="4_ragdoll"]
+[ext_resource type="Script" path="res://scripts/weapon_component.gd" id="5_weapon"]
+[ext_resource type="Script" path="res://scripts/cover_component.gd" id="6_cover"]
+
+[sub_resource type="CapsuleShape3D" id="CapsuleShape3D_body"]
+radius = 0.34
+height = 1.78
+
+[sub_resource type="SphereShape3D" id="SphereShape3D_torso"]
+radius = 0.24
+
+[node name="Player" type="CharacterBody3D" groups=["player"]]
+collision_layer = 2
+collision_mask = 1
+script = ExtResource("1_player")
+
+[node name="CollisionShape3D" type="CollisionShape3D" parent="."]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0.89, 0)
+shape = SubResource("CapsuleShape3D_body")
+
+[node name="VisualRoot" type="Node3D" parent="."]
+
+[node name="CharacterModel" parent="VisualRoot" instance=ExtResource("2_model")]
+
+[node name="WallChestRay" type="RayCast3D" parent="VisualRoot"]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 1.25, 0.12)
+target_position = Vector3(0, 0, 0.78)
+collision_mask = 1
+
+[node name="WallHeadRay" type="RayCast3D" parent="VisualRoot"]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 1.6, 0.12)
+target_position = Vector3(0, 0, 0.76)
+collision_mask = 1
+
+[node name="WallTorsoShape" type="ShapeCast3D" parent="VisualRoot"]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 1.32, 0.08)
+shape = SubResource("SphereShape3D_torso")
+target_position = Vector3(0, 0, 0.54)
+collision_mask = 1
+
+[node name="LedgeWallRay" type="RayCast3D" parent="VisualRoot"]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 1.5, 0.12)
+target_position = Vector3(0, 0, 0.85)
+collision_mask = 1
+
+[node name="VaultLowRay" type="RayCast3D" parent="VisualRoot"]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0.62, 0.12)
+target_position = Vector3(0, 0, 0.95)
+collision_mask = 1
+
+[node name="VaultHighRay" type="RayCast3D" parent="VisualRoot"]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 1.38, 0.12)
+target_position = Vector3(0, 0, 0.95)
+collision_mask = 1
+
+[node name="CameraPivot" type="Node3D" parent="."]
+top_level = true
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 1.55, 0)
+
+[node name="SpringArm3D" type="SpringArm3D" parent="CameraPivot"]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0.55, 0.12, 0)
+collision_mask = 1
+spring_length = 3.2
+margin = 0.2
+
+[node name="Camera3D" type="Camera3D" parent="CameraPivot/SpringArm3D"]
+current = true
+fov = 65.0
+
+[node name="AnimationTree" type="AnimationTree" parent="."]
+active = false
+
+[node name="ParkourComponent" type="Node" parent="."]
+script = ExtResource("3_parkour")
+
+[node name="SoftRagdollController" type="Node" parent="."]
+script = ExtResource("4_ragdoll")
+
+[node name="WeaponComponent" type="Node" parent="."]
+script = ExtResource("5_weapon")
+
+[node name="CoverComponent" type="Node" parent="."]
+script = ExtResource("6_cover")

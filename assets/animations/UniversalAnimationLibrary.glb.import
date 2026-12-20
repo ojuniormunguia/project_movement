@@ -1,0 +1,67 @@
+[remap]
+
+importer="animation_library"
+importer_version=1
+type="AnimationLibrary"
+uid="uid://dvwdkggcqngem"
+path="res://.godot/imported/UniversalAnimationLibrary.glb-36a0bb5a48a9a5dbd7f7e609cbd4fbc6.res"
+
+[deps]
+
+source_file="res://assets/animations/UniversalAnimationLibrary.glb"
+dest_files=["res://.godot/imported/UniversalAnimationLibrary.glb-36a0bb5a48a9a5dbd7f7e609cbd4fbc6.res"]
+
+[params]
+
+nodes/root_type=""
+nodes/root_name=""
+nodes/apply_root_scale=true
+nodes/root_scale=1.0
+nodes/import_as_skeleton_bones=false
+nodes/use_node_type_suffixes=true
+meshes/ensure_tangents=true
+meshes/generate_lods=true
+meshes/create_shadow_meshes=true
+meshes/light_baking=1
+meshes/lightmap_texel_size=0.2
+meshes/force_disable_compression=false
+skins/use_named_skins=true
+animation/import=true
+animation/fps=30
+animation/trimming=false
+animation/remove_immutable_tracks=true
+animation/import_rest_as_RESET=false
+import_script/path=""
+_subresources={
+"animations": {
+"Crouch_Fwd_Loop": {
+"settings/loop_mode": 1
+},
+"Crouch_Idle_Loop": {
+"settings/loop_mode": 1
+},
+"Idle_Loop": {
+"settings/loop_mode": 1
+},
+"Jog_Fwd_Loop": {
+"settings/loop_mode": 1
+},
+"Jump_Loop": {
+"settings/loop_mode": 1
+},
+"Pistol_Idle_Loop": {
+"settings/loop_mode": 1
+},
+"Push_Loop": {
+"settings/loop_mode": 1
+},
+"Sprint_Loop": {
+"settings/loop_mode": 1
+},
+"Walk_Loop": {
+"settings/loop_mode": 1
+}
+}
+}
+gltf/naming_version=0
+gltf/embedded_image_handling=1
